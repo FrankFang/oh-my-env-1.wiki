@@ -1,6 +1,6 @@
 # 如何配置
 
-## 创建 ssh key
+## 创建 ssh key 并上传到 GitHub
 
 运行命令
 
